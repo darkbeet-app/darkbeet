@@ -8,7 +8,7 @@
 
 ## What is it?
 
-DarkBeet turns a pocket game handheld into a musical instrument. You build a beat from two kicks, a snare and a hat, lay a drone under it, and play the whole thing live with the two thumbsticks. The drone is where it gets strange: it can be a synth chord, but also a V8 engine, a night train, a thunderstorm, waves breaking on a beach, or a cicada on a tree. Every sound is computed as you play, with no samples, and every sound has its own moving picture, so you see what you hear. You don't need to know any music theory or to have used a groovebox before. Press one button and a beat is playing. Everything after that is making it yours.
+DarkBeet turns the TrimUI Brick Pro (a pocket game handheld device) into a musical instrument. You build a beat from two kicks, a snare and a hat, lay a drone under it, and play the whole thing live with the two thumbsticks. The drone is where it gets strange: it can be a synth chord, but also a V8 engine, a night train, a thunderstorm, waves breaking on a beach, or a cicada on a tree. Every sound is computed as you play, with no samples, and every sound has its own moving picture, so you see what you hear. You don't need to know any music theory or to have used a groovebox before. Press one button and a beat is playing. Everything after that is making it yours.
 
 **New to this kind of thing?** A *groovebox* is a drum machine and a synthesizer in one box. You don't play it note by note. You set up a short loop, it goes round and round, and you change it while it plays.
 
