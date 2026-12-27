@@ -1,0 +1,15 @@
+name: release
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: darkbeet-app/darkbeet
+    steps:
+      - run: |
+          gh api -H "Accept: application/octet-stream" repos/darkbeet-app/darkbeet/releases/assets/953429750 > DarkBeet-1.0.zip
+          echo "e177b9b724e4528980719b582a544e6d4f8ea3b005eaf38364328bfb0a72aa1c  DarkBeet-1.0.zip" | sha256sum -c
+          gh release create v1.0 DarkBeet-1.0.zip --target main --latest --title "DarkBeet 1.0" --notes "The first release, for the TrimUI Brick Pro with the firmware it comes with. Unzip it and read READ ME FIRST.txt."
