@@ -1,0 +1,113 @@
+DarkBeet has no recordings in it: every sound is computed. Thanks to those whose work it learned from.
+
+== DRUM MODELS (the ANALOG and SYNTH kick and snare), ported from Plaits
+
+Original code: Copyright 2016 Emilie Gillet (emilie.o.gillet@gmail.com), MIT license:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+== RECORDINGS THE SOUNDS WERE MATCHED TO (not included)
+
+The KICK, SNARE and HAT "STUDIO" hits were matched to recordings from DRSKit by the DrumGizmo team
+  (Lars Muldjord, Bent Bisballe Nyeng) and Jes Eiler, https://drumgizmo.org, licensed under Creative
+  Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/.
+
+The drone's machines, weather, sea, creatures and pulse, from Freesound (https://freesound.org):
+
+  vtwin-a.wav  "Harley Idleing.wav" by garysanford, https://freesound.org/s/178111/
+               CC BY 3.0, https://creativecommons.org/licenses/by/3.0/  (4-34 s, mono)
+  vtwin-b.wav  "Harley Davidson Sportster - Idling with Engine Revs" by demodave,
+               https://freesound.org/s/502690/  CC0 1.0  (idle at 138.5-149.5 s, stereo)
+  rain-a.wav    "Rain on leaves.m4a" by Damascus8, https://freesound.org/s/671244/  CC0 1.0  (0.5-37.5 s, mono)
+  rain-b.wav    "City Traffic, Rainy Night" by HECKFRICKER, https://freesound.org/s/723695/  CC0 1.0  (44-76 s)
+  rain-c.wav    "Interior heavy rain on a skylight" by Anya_Media, https://freesound.org/s/872569/  CC0 1.0  (82-114 s)
+  wind-a.wav    "Winter wild wind howled through the windows" by lastraindrop, https://freesound.org/s/716989/  CC0 1.0  (270-315 s)
+  wind-b.wav    "Window moans howl winter cold 60km gusts" by TRP, https://freesound.org/s/573194/  CC0 1.0  (50-110 s, mono)
+  v8-a.wav     "Chrysler Start and Idle (Exhaust perspective)" by lonemonk,
+               https://freesound.org/s/240671/  CC BY 4.0, https://creativecommons.org/licenses/by/4.0/  (3-33 s, mono)
+  v8-b.wav     "Open header V8 cars idling and revving" by holderall,
+               https://freesound.org/s/432508/  CC0 1.0  (idle at 120-137 s)
+  storm-a.wav, thunder-a1..a4.wav  "Thunder rain - suburban city s-Hertogenbosch Netherlands" by klankbeeld,
+               https://freesound.org/s/875765/  CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+               (rain 22-52 s; claps from 1.6, 99.6, 149 and 166.5 s; the claps matched as made low, 12-21)
+  storm-b.wav, thunder-b1..b4.wav  "200708 Thunders various, big, med, distant, crack booming, hiss of rain" by TRP,
+               https://freesound.org/s/567746/  CC0 1.0  (44-89 s; claps from 3, 12, 27.5 and 133 s)
+  leaves-a.wav  "Wind with dry leaves sometimes and sea far away" by Bronxio, https://freesound.org/s/376645/  CC0 1.0  (10-55 s)
+  leaves-b.wav  "foliage leaves rustle brush movement" by kyles, https://freesound.org/s/637547/  CC0 1.0  (16-47 s)
+  train.wav    "Indiana Night Train June 13 1 EQ.wav" by chripei, https://freesound.org/s/194493/
+               CC BY 4.0, https://creativecommons.org/licenses/by/4.0/  (2-43 s; a far horn blows in it up to 27 s)
+  train-bed.wav  the same, its last 11 s: the bed alone, no horn (the synth bed is fitted to this)
+  horn.wav, horn-hold.wav
+               "Train Horn 71 (Distant, Clean).mp3" by FunWithSound, https://freesound.org/s/591873/
+               CC0 1.0  (the first, low blast, 0.3-3.1 s; horn-hold loops its middle, 1.0-2.4 s)
+  pass.wav     "Distant Train" by flumpytripod, https://freesound.org/s/841541/  CC0 1.0
+               (18.2-22.3 s, then 0.5-4.6 s, crossfaded)
+  waves-a.wav  "waves pebble beach frothy close2.flac" by kyles, https://freesound.org/s/450637/  CC0 1.0
+               (from Freesound's HQ mp3 preview, 5-65 s)
+  waves-b.wav  "Waves crashing close-up with sea foam" by flood-mix, https://freesound.org/s/413326/
+               CC BY 3.0, https://creativecommons.org/licenses/by/3.0/  (from Freesound's HQ mp3 preview, 5-65 s)
+  ocean-a.wav  "Ocean Surf on Martha's Vineyard" by Filmscore, https://freesound.org/s/825410/  CC0 1.0
+               (from Freesound's HQ mp3 preview, 5-65 s, mono)
+  ocean-b.wav  "NorthSeaWaves.wav" by derjuli, https://freesound.org/s/824106/  CC0 1.0
+               (from Freesound's HQ mp3 preview, 5-65 s)
+  gulls.wav    "Nieuwpoort Seagulls 02" by rthijs, https://freesound.org/s/864817/  CC0 1.0
+               (from Freesound's HQ mp3 preview, 5-65 s)
+  pipers.wav   "Oystercatchers.aiff" by simongray, https://freesound.org/s/400068/  CC0 1.0
+               (from Freesound's HQ mp3 preview, 0-40 s)
+  curlew.wav   "Garden birdsong with Curlew.wav" by mossie55, https://freesound.org/s/475971/  CC0 1.0
+               (from Freesound's HQ mp3 preview, 8-48 s; the curlew ~12-17 s, other birds around it)
+  terns.wav    "G21-06-Tern calls.wav" by craigsmith, https://freesound.org/s/438260/  CC0 1.0
+               (from Freesound's HQ mp3 preview, 1.5-15.5 s)
+  underwater-a.wav  "Hydrophone_wave_sea_01.wav" by leonseptavaux, https://freesound.org/s/397121/
+               CC BY 4.0, https://creativecommons.org/licenses/by/4.0/  (from Freesound's HQ mp3 preview, 5-65 s)
+  underwater-b.wav  "Hydrophone in a River" by Sacha.Julien, https://freesound.org/s/726218/  CC0 1.0
+               (from Freesound's HQ mp3 preview, 5-65 s)
+  crickets-a.wav "200906 Cricket, single close loud, PEC pm" by TRP, https://freesound.org/s/568820/  CC0 1.0  (from the preview; 5-35 s)
+  crickets-b.wav "Yeongdong Summer Night - Insect Chorus Soundscape" by Cheolmin_Lee, https://freesound.org/s/841277/  CC BY 4.0  (45-75 s)
+  cicadas-a.wav  "190818_0582_FR_Cicada_and_crickets_in_quiet_mountains" by kevp888, https://freesound.org/s/851480/  CC BY 4.0  (30-60 s)
+  cicadas-b.wav  "Cicadas on a Hot Afternoon in the Gorge" by iainmccurdy, https://freesound.org/s/817917/  CC BY 4.0  (5-35 s)
+  swarm-a.wav    "Intense Angry Bee Swarm (stereo)" by RealSquink, https://freesound.org/s/788025/  CC0 1.0  (105-135 s)
+  swarm-b.wav    "Swarm_Bees_outdoor_stereo" by leonseptavaux, https://freesound.org/s/573839/  CC BY 4.0  (15-45 s)
+  rattle-a.wav   "SIVALOGANATHAN_Virginie_2019_2020_Rattlesnake" by iut_Paris8, https://freesound.org/s/514235/  CC0 1.0  (5.8-8.6 s)
+
+PULSE (2026-12-22, from Freesound's HQ mp3 previews, the first 15 s):
+  monitor-a.wav  "Heart Monitor Beep" by samfk360, https://freesound.org/s/148897/  CC0 1.0
+  monitor-b.wav  "heart monitor running, speeding up, flatlining.wav" by vestibule-door, https://freesound.org/s/668979/  CC0 1.0
+  heart-a.wav    "Heartbeat.mp3" by UnderASpell, https://freesound.org/s/692820/  CC0 1.0
+  heart-b.wav    "heartbeat 60bpm.wav" by klangfabrik, https://freesound.org/s/234047/  CC0 1.0
+  clock-1.wav    "Foley_Object_Clock_Old_Tick_Sequence_Stereo" by Nox_Sound, https://freesound.org/s/790019/  CC0 1.0
+  clock-7.wav    "Mechanical Grandfather Clock (loopable)" by PixelProphecy, https://freesound.org/s/497017/  CC BY 4.0
+  clock-4.wav    "Clock ticking" by VlatkoBlazek, https://freesound.org/s/260878/  CC BY 4.0
+  clock-10.wav   "Clock Tick Stereo Close" by TimoSchmied, https://freesound.org/s/530967/  CC BY 4.0
+  clock-13.wav   "2018 07 clock ticking.flac" by arseniiv, https://freesound.org/s/459702/  CC0 1.0
+  steps-a.wav    "walking on stone" by HyperFoley, https://freesound.org/s/792077/  CC0 1.0
+  steps-b.wav    "walking on gravel field recording" by Garuda1982, https://freesound.org/s/434039/  CC0 1.0
+
+DRUMS/KICK/*.wav, DRUMS/SNARE/*.wav, DRUMS/HAT/*.wav (references for the computed KICK, SNARE and HAT hits, app/src/drum_*_tables.h)
+  From DRSKit by the DrumGizmo team (Lars Muldjord, Bent Bisballe Nyeng) and Jes Eiler,
+  https://drumgizmo.org (SFZ edition: https://github.com/sfzinstruments/DrumGizmo.DRSKit).
+  CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Drum samples provided by DrumGizmo.org.
+  Changes:
+  kick: the inside and front-head microphones (the front one delayed to line up and turned over), the room
+  microphones in the -room files, EQ'd (low cut at 30 Hz, +3 dB at 60 Hz, -5 dB at 350 Hz, +12 dB at 3.5 kHz);
+  snare: the top and bottom microphones blended
+  (the bottom one turned over), the two room microphones in the -room files, all EQ'd (low cut at 90 Hz,
+  -8 dB at 250 Hz, +13 dB high shelf from 2.5 kHz);
+  hi-hat: the close microphone only; a few strengths of each hit picked; each hit
+  trimmed to its start, long rings shortened with a fade, levels matched, 16-bit with dither.
