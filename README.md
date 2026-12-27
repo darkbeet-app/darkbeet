@@ -1,10 +1,16 @@
 # DarkBeet
 
-**A dark techno groovebox for the TrimUI Brick Pro.** Two kicks, snare, hat and a drone that can be a synth, a V8, a thunderstorm or a heartbeat. Everything you hear is computed live. There are no samples.
+**A dark techno groovebox for the TrimUI Brick Pro.**
 
 ![Drones that are machines](media/machines.gif)
 
-[Hear it](media/machines.mp4) · **[Download](../../releases/latest)** · [Install](#install) · [Quick start](#quick-start) · [Controls](#controls)
+[Hear it](media/machines.mp4) · **[Download](../../releases/latest)** · [Install](#install) · [Your first five minutes](#your-first-five-minutes) · **[The full guide](GUIDE.md)**
+
+## What is it?
+
+DarkBeet turns a pocket game handheld into a musical instrument. You build a beat from two kicks, a snare and a hat, lay a drone under it, and play the whole thing live with the two thumbsticks. The drone is where it gets strange: it can be a synth chord, but also a V8 engine, a night train, a thunderstorm, waves breaking on a beach, or a cicada on a tree. Every sound is computed as you play, with no samples, and every sound has its own moving picture, so you see what you hear. You don't need to know any music theory or to have used a groovebox before. Press one button and a beat is playing. Everything after that is making it yours.
+
+**New to this kind of thing?** A *groovebox* is a drum machine and a synthesizer in one box. You don't play it note by note. You set up a short loop, it goes round and round, and you change it while it plays.
 
 ## What it does
 
@@ -23,7 +29,7 @@ Every instrument draws its own sound. Turn a setting and the picture changes wit
 [With sound](media/instruments.mp4)
 
 ### Drones from machines and nature
-Engines, a train, a fan, storms, the sea, crickets, a heart monitor, and synth chords. Each has its own moving picture.
+Crickets, a cicada, waves, the open ocean, a storm, a heart monitor. Engines, a train and a fan too, and synth chords. Each has its own moving picture.
 
 ![Drones from nature](media/nature.gif)
 
@@ -54,20 +60,31 @@ You need a **TrimUI Brick Pro** with the firmware it comes with (tested on 1.1.2
 
 **Updating:** the same steps. Replace the old folder in **Apps**. Your songs, presets and exports are safe: they live in their own **DarkBeet** folder at the top of the card.
 
-## Quick start
+## Your first five minutes
 
-1. Press **FN1**. You get a new beat with new sounds, already playing. Press it again for another. Hold it to go back.
-2. Push the **right stick** up, then left. That's a delay throw, then a loop.
-3. Pull the **left stick** left to darken everything, and let go.
-4. Press **R1** until you see **GRID**. Move with the D-pad, press **A** to add a hit, and hold **A** with the D-pad to change its level.
-5. Press **R1** for **INSTR** and **L2 / R2** to pick a track. Hold **A** with the D-pad to change a setting.
-6. Like what you did? It's already saved.
+**1. Press FN1.** A new beat with new sounds starts playing. Press it again for another one. Hold it to go back to the one before.
+
+![FN1 makes a beat](media/guide/generate.gif)
+
+**2. Push the right stick.** Up is echoes, right is a big space, down is a swirl, left is a loop. Let go and it falls away.
+
+![What the sticks do](media/guide/sticks.gif)
+
+**3. Change the beat.** Press **R1** or **L1** until **GRID** is lit at the top. Each column is a sound and each row is a moment in time.
+Move with the **D-pad** and press **A** to add a hit. The number that appears is how hard it hits. Hold **A** and press up or down to change it.
+**B** takes a hit away. **Y** undoes whatever you did last.
+
+![Add, change, clear and undo a hit](media/guide/step.gif)
+
+**4. That's it.** What you made is saved by itself. The two lines at the bottom of the screen always say where you are and what the buttons do there.
+
+**[The full guide](GUIDE.md)** explains every page, with a clip for each thing you can do.
 
 ### Get your music out
 - **As a file:** on the SONG page press **L1** for the song list, then **X** and **EXPORT**. The WAV is on the SD card, in `DarkBeet/exports`. Copy it with the USB Storage app, or put the card in your computer.
 - **Live:** run a cable from the headphone jack to an audio interface, mixer, camera or computer, and record what you play.
 
-## Controls
+## Controls at a glance
 
 | Button | What it does |
 |---|---|
@@ -75,10 +92,10 @@ You need a **TrimUI Brick Pro** with the firmware it comes with (tested on 1.1.2
 | **L1 / R1** | Page: SONG, GRID, INSTR, FX, MIX |
 | **L2 / R2** | Track |
 | **D-pad** | Move |
-| **A** | Yes. Hold it with the D-pad to change a value |
-| **B** | Back, or clear a step |
+| **A** | Yes, or add a hit. Hold it and press the D-pad to change a number |
+| **B** | Back. On the grid: take a hit away |
 | **X** | Menu |
-| **Y** | Undo. Hold it to redo |
+| **Y** | Undo your last change. Hold it to redo |
 | **Left stick** | Filter: left darker, right brighter. Up: resonance. Down: choke |
 | **Right stick** | Up: delay. Right: reverb. Down: modulation. Left: loop. Press in to keep it going |
 | **FN1** | A new beat with new sounds. Hold it to take it back |
