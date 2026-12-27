@@ -12,9 +12,9 @@ DarkBeet turns the TrimUI Brick Pro (a pocket game handheld device) into a music
 
 <p align="center"><img src="media/brick.jpg" width="420" alt="DarkBeet on a TrimUI Brick Pro, held in two hands: a cicada on the screen"><br><sub>DarkBeet on a TrimUI Brick Pro</sub></p>
 
-[![Watch the trailer, 40 seconds, with sound](media/trailer.png)](media/trailer.mp4)
+https://github.com/user-attachments/assets/a6b73c9a-277a-448e-be66-60c54661af3a
 
-**[Watch the trailer](media/trailer.mp4)** (40 seconds, with sound)
+**The trailer**, 40 seconds. It starts silent: turn the sound on in the player. ([Open it on its own](media/trailer.mp4))
 
 **New to this kind of thing?** A *groovebox* is a drum machine and a synthesizer in one box. You don't play it note by note. You set up a short loop, it goes round and round, and you change it while it plays.
 
