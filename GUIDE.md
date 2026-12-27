@@ -59,13 +59,12 @@ There are five pages. Their names are at the top, and the lit one is where you a
 | **SELECT + START** | Quit |
 
 ### Y: undo
-**Y** takes back the last thing you changed, on any page: a hit, a setting, a whole new beat. Press it again to go further back, up to 200 changes. **Hold Y** to bring a change back.
+**Y** takes back the last thing you changed, on any page: a hit, a setting, a mute, the tempo, a whole new beat. Press it again to go further back, up to 200 changes. **Hold Y** to bring a change back.
 
 So try things. Almost everything can be taken back.
 
-A few things work differently:
+Two things work differently:
 - New, copied or deleted **patterns**, and changes to the **song list**, are undone on the SONG page.
-- **Mute, solo and the tempo** aren't undone with Y. Set them back by hand.
 - Deleting a whole **song** can't be undone. It asks you first.
 
 ### FN1: a new beat
@@ -74,6 +73,13 @@ A few things work differently:
 ![FN1 makes a beat](media/guide/generate.gif)
 
 [sound](media/guide/generate.mp4)
+
+### The dice: a new idea for one track
+FN1 changes everything at once. The **dice** change just one track and leave the rest alone.
+- **A new rhythm:** on GRID, press **X** and choose the dice icon.
+- **A new sound:** on INSTR, go down to the row of icons and choose the dice.
+
+Press **A** to roll, and again for another. **Y** goes back to the one before. A good way to start: press FN1 until the beat feels right, then roll the dice on the one track you don't like.
 
 ### SELECT: the tempo
 The tempo is the speed of the beat, in beats a minute (**BPM**), at the top right. Techno is often around 130.
