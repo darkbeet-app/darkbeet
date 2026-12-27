@@ -4,9 +4,7 @@
 
 <p align="center"><b>A dark techno groovebox for the TrimUI Brick Pro.</b></p>
 
-![Drones that are machines](media/machines.gif)
-
-[Hear it](media/machines.mp4) · **[Download](../../releases/latest)** · [Install](#install) · [Your first five minutes](#your-first-five-minutes) · **[The full guide](GUIDE.md)**
+**[Download](../../releases/latest)** · [Install](#install) · [Your first five minutes](#your-first-five-minutes) · **[The full guide](GUIDE.md)**
 
 ## What is it?
 
@@ -36,6 +34,10 @@ Crickets, a cicada, waves, the open ocean, a storm, a heart monitor. Engines, a 
 ![Drones from nature](media/nature.gif)
 
 [With sound](media/nature.mp4)
+
+![Drones that are machines](media/machines.gif)
+
+[With sound](media/machines.mp4)
 
 ### Throw effects with your thumb
 Push the right stick: up for delay, right for reverb, down for modulation, left to loop. Let go and it falls away.
