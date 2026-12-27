@@ -52,7 +52,7 @@ You need a **TrimUI Brick Pro** with the firmware it comes with (tested on 1.1.2
 3. Copy the **DarkBeet** folder into the card's **Apps** folder.
 4. Eject the drive and leave USB Storage. DarkBeet is under **Apps**.
 
-**Updating:** your songs are inside `Apps/DarkBeet`, so don't replace that folder. Follow the update steps in `READ ME FIRST.txt`.
+**Updating:** the same steps. Replace the old folder in **Apps**. Your songs, presets and exports are safe: they live in their own **DarkBeet** folder at the top of the card.
 
 ## Quick start
 
@@ -64,7 +64,7 @@ You need a **TrimUI Brick Pro** with the firmware it comes with (tested on 1.1.2
 6. Like what you did? It's already saved.
 
 ### Get your music out
-- **As a file:** on the SONG page press **L1** for the song list, then **X** and **EXPORT**. The WAV is on the SD card, in `Apps/DarkBeet/exports`. Copy it with the USB Storage app, or put the card in your computer.
+- **As a file:** on the SONG page press **L1** for the song list, then **X** and **EXPORT**. The WAV is on the SD card, in `DarkBeet/exports`. Copy it with the USB Storage app, or put the card in your computer.
 - **Live:** run a cable from the headphone jack to an audio interface, mixer, camera or computer, and record what you play.
 
 ## Controls
