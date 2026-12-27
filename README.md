@@ -4,6 +4,8 @@
 
 <p align="center"><b>A dark techno groovebox for the TrimUI Brick Pro.</b></p>
 
+<p align="center">An app by <a href="https://github.com/danwadeGitHub">Dan Wade</a></p>
+
 **[Download](../../releases/latest)** · [Install](#install) · [Your first five minutes](#your-first-five-minutes) · **[The full guide](GUIDE.md)**
 
 ## What is it?
