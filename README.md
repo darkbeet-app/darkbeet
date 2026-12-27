@@ -10,6 +10,8 @@
 
 DarkBeet turns the TrimUI Brick Pro (a pocket game handheld device) into a musical instrument. You build a beat from two kicks, a snare and a hat, lay a drone under it, and play the whole thing live with the two thumbsticks. The drone is where it gets strange: it can be a synth chord, but also a V8 engine, a night train, a thunderstorm, waves breaking on a beach, or a cicada on a tree. Every sound is computed as you play, with no samples, and every sound has its own moving picture, so you see what you hear. You don't need to know any music theory or to have used a groovebox before. If you're not sure where to begin, DarkBeet gives you ideas: press **FN1** and it writes a whole new beat with new sounds, already playing. Or roll the **dice** for just one track, for a new rhythm or a new sound. Keep what you like, change the rest, and make it yours.
 
+<p align="center"><img src="media/brick.jpg" width="420" alt="DarkBeet on a TrimUI Brick Pro, held in two hands: a cicada on the screen"><br><sub>DarkBeet on a TrimUI Brick Pro</sub></p>
+
 [![Watch the trailer, 40 seconds, with sound](media/trailer.png)](media/trailer.mp4)
 
 **[Watch the trailer](media/trailer.mp4)** (40 seconds, with sound)
@@ -124,3 +126,5 @@ Move with the **D-pad** and press **A** to add a hit. The number that appears is
 ## Licence
 
 DarkBeet is free to download and use. It isn't open source: please link here instead of sharing copies. See [LICENSE](LICENSE), and [CREDITS](CREDITS.txt) for the people whose work it learned from.
+
+DarkBeet is an independent project. It is not made or endorsed by TrimUI.
