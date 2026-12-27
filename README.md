@@ -1,6 +1,8 @@
-# DarkBeet
+<p align="center"><img src="media/beet.gif" width="480" alt="The dark beet, sending out a wave on every beat"></p>
 
-**A dark techno groovebox for the TrimUI Brick Pro.**
+<h1 align="center">DarkBeet</h1>
+
+<p align="center"><b>A dark techno groovebox for the TrimUI Brick Pro.</b></p>
 
 ![Drones that are machines](media/machines.gif)
 
