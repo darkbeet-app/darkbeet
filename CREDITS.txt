@@ -99,7 +99,7 @@ PULSE (2026-12-22, from Freesound's HQ mp3 previews, the first 15 s):
   steps-a.wav    "walking on stone" by HyperFoley, https://freesound.org/s/792077/  CC0 1.0
   steps-b.wav    "walking on gravel field recording" by Garuda1982, https://freesound.org/s/434039/  CC0 1.0
 
-DRUMS/KICK/*.wav, DRUMS/SNARE/*.wav, DRUMS/HAT/*.wav (references for the computed KICK, SNARE and HAT hits, app/src/drum_*_tables.h)
+DRUMS/KICK/*.wav, DRUMS/SNARE/*.wav, DRUMS/HAT/*.wav (references for the computed KICK, SNARE and HAT hits)
   From DRSKit by the DrumGizmo team (Lars Muldjord, Bent Bisballe Nyeng) and Jes Eiler,
   https://drumgizmo.org (SFZ edition: https://github.com/sfzinstruments/DrumGizmo.DRSKit).
   CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Drum samples provided by DrumGizmo.org.
